@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", "Alex Brush", "Pinyon Script", cursive;
+  --font-pinyon: "Pinyon Script", cursive;
+  --font-alex: "Alex Brush", cursive;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-cream: #F7F1EB;
+  --color-ivory: #EDE3D8;
+  --color-ink: #4A4238;
+  --color-mocha: #7C7062;
+  --color-champagne: #C2A374;
+  --color-sage: #8D9B7E;
+
+  --color-rose-50: #F7F1EB;
+  --color-rose-100: #F7F1EB;
+  --color-rose-200: #EDE3D8;
+  --color-rose-300: #C2A374;
+  --color-rose-400: #8D9B7E;
+  --color-rose-500: #4A4238;
+  --color-rose-600: #4A4238;
+  --color-rose-700: #4A4238;
+  --color-rose-800: #4A4238;
+  --color-rose-900: #393229;
+
+  --color-gold-300: #EDE3D8;
+  --color-gold-400: #C2A374;
+  --color-gold-500: #C2A374;
+  --color-gold-600: #8A6B3C;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #F7F1EB;
+  color: #4A4238;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility Font Classes */
+.font-serif {
+  font-family: var(--font-serif);
+}
+.font-cormorant {
+  font-family: var(--font-cormorant);
+}
+.font-script {
+  font-family: var(--font-script);
+}
+.font-pinyon {
+  font-family: var(--font-pinyon);
+}
+.font-alex {
+  font-family: var(--font-alex);
+}
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Warm neutral scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F1EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #8D9B7E;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4A4238;
+}
+
+::selection {
+  background: #4A4238;
+  color: #FFFFFF;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
